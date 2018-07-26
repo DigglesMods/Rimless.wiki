@@ -1,5 +1,5 @@
-#Randlos/Rimless
-##Deutsch
+# Randlos/Rimless
+## Deutsch
 Entfernt den abgerundeten schwarzen Rand des Spiels.
-##English
+## English
 Removes the black frame from the Game.
